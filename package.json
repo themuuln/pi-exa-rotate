@@ -1,0 +1,22 @@
+{
+  "name": "pi-exa-rotate",
+  "version": "1.0.0",
+  "description": "Exa API key rotation and usage tracking for Pi coding agent",
+  "keywords": ["pi-package", "exa", "api-key", "rotation", "search"],
+  "author": "themuuln",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/themuuln/pi-exa-rotate"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
